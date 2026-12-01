@@ -18,6 +18,14 @@ const publications = [
     year: 2026,
     url: "https://www.ijcai.org/proceedings/2026/383",
   },
+  {
+    title: "Hamiltonian Property Testing via Block Encoding",
+    authors: "Aprup Kale, John Kallaugher",
+    venue: "Preprint",
+    type: "Preprint",
+    year: 2026,
+    url: "https://arxiv.org/abs/2611.41431",
+  }
 ];
 
 const PublicationsSection = () => {
