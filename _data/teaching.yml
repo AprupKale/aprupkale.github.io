@@ -1,0 +1,20 @@
+- code: CS3230
+  title: Design and Analysis of Algorithms
+  term: AY2024/25 and AY2025/26
+  description: Fundamental concepts in algorithm design and analysis.
+- code: CS2109S
+  title: Introduction to AI and Machine Learning
+  term: AY2024/25 and AY2025/26
+  description: Core ideas and techniques in artificial intelligence and machine learning.
+- code: CS2040S
+  title: Data Structures and Algorithms
+  term: AY2023/24 Semester 2
+  description: Introduction to fundamental data structures and algorithms.
+- code: CS2030S
+  title: Programming Methodology II
+  term: AY2023/24
+  description: Continuation of programming concepts with a focus on object-oriented programming.
+- code: CS1101S
+  title: Programming Methodology I
+  term: AY2023/24 Semester 1
+  description: Introduction to fundamental programming concepts and techniques.
