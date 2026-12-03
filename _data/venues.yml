@@ -1,3 +1,7 @@
 IJCAI:
   url: https://www.ijcai.org/
-Preprint: {}
+  color: "#2f4f4f"
+
+arXiv:
+  url: https://arxiv.org/
+  color: "#b31b1b"
