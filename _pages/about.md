@@ -15,11 +15,9 @@ latest_posts:
   enabled: false
 ---
 
-I am a Research Assistant in the Department of Computer Science at the National University of Singapore, advised by [Prof. John Kallaugher](https://www.johnkallaugher.com/). My research currently focuses on quantum property testing.
+I am a Research Assistant at the National University of Singapore, advised by [Prof. John Kallaugher](https://www.johnkallaugher.com/). I recently completed my undergraduate studies in Computer Science at the National University of Singapore. My undergraduate thesis was advised by [Prof. Divesh Aggarwal](https://sites.google.com/site/diveshhomepage/). I am currently applying to PhD programs in Computer Science.
 
-I recently completed my undergraduate studies in Computer Science at the National University of Singapore. My undegraduate thesis was advised by [Prof. Divesh Aggarwal](https://sites.google.com/site/diveshhomepage/). I am currently applying to PhD programs in Computer Science.
-
-I am broadly interested in theoretical computer science and quantum computing. I am particularly interested in working on quantum algorithms, quantum learning theory, and quantum cryptography.
+My research currently focuses on quantum property testing. I am broadly interested in theoretical computer science and quantum computing. I am particularly interested in working on quantum algorithms, quantum learning theory, and quantum cryptography.
 
 <!-- [Resume]({{ "/docs/Aprup%20Kale%20-%20Resume.pdf" | relative_url }}) · [Curriculum Vitae]({{ "/docs/Aprup%20Kale%20-%20Curriculum%20Vitae.pdf" | relative_url }}) · [Transcript]({{ "/docs/Aprup%20Kale%20-%20Transcript.pdf" | relative_url }}) -->
 
