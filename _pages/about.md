@@ -6,8 +6,7 @@ subtitle: Research Assistant · Department of Computer Science · National Unive
 profile:
   align: right
   image: aprup-kale-2.jpeg
-  image_circular: false
-  more_info: <p>Department of Computer Science</p><p>National University of Singapore</p>
+  image_circular: true
 selected_papers: true
 social: true
 announcements:
@@ -21,8 +20,6 @@ I am a Research Assistant in the Department of Computer Science at National Univ
 I am currently applying to PhD programs in Computer Science.
 
 [Resume]({{ "/docs/Aprup%20Kale%20-%20Resume.pdf" | relative_url }}) · [Curriculum Vitae]({{ "/docs/Aprup%20Kale%20-%20Curriculum%20Vitae.pdf" | relative_url }}) · [Transcript]({{ "/docs/Aprup%20Kale%20-%20Transcript.pdf" | relative_url }})
-
-Passionate about exploring theoretical computer science, with a keen interest in quantum algorithms.
 
 ## Research Interests
 
